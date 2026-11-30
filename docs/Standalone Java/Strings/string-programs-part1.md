@@ -406,7 +406,40 @@ for (char ch : s.toLowerCase().toCharArray()) {
 // Remaining are consonants
 System.out.println("V:" + v + " C:" + (s.length() - v)); // Output: V:5 C:5
 ```
+------------------------------------------------------------------------
 
+### Approach 3
+```
+public class VowelConsonantCount {
+
+    public static void main(String[] args) {
+
+        String word = "Automation";
+
+        int vowels = 0;
+        int consonants = 0;
+
+        word = word.toLowerCase();
+
+        for (int i = 0; i < word.length(); i++) {
+
+            char ch = word.charAt(i);
+
+            if (ch >= 'a' && ch <= 'z') {
+
+                if (ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u') {
+                    vowels++;
+                } else {
+                    consonants++;
+                }
+            }
+        }
+
+        System.out.println("Vowels: " + vowels);
+        System.out.println("Consonants: " + consonants);
+    }
+}
+```
 ------------------------------------------------------------------------
 
 ## 🔹 8. Count Words
